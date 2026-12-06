@@ -127,6 +127,17 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, is
                 <ExternalLink className="w-3 h-3 text-neutral-400" />
               </a>
             )}
+            {project.liveUrl && (
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-['JetBrains_Mono'] font-semibold rounded-full bg-emerald-500/15 text-emerald-400 hover:bg-emerald-500/25 transition-all border border-emerald-500/30"
+              >
+                <span>Live Demo</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            )}
             {project.figmaUrl && (
               <a
                 href={project.figmaUrl}

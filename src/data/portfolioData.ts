@@ -93,6 +93,54 @@ export const technicalProjects: Project[] = [
     githubUrl: 'https://github.com/Itsjust-dan/phishguard',
   },
   {
+    id: 'hashguard',
+    title: 'HashGuard — Offline Password Security Audit Toolkit',
+    category: 'cybersecurity',
+    categoryLabel: 'Cybersecurity · Security Tooling',
+    year: '2026',
+    subtitle: 'Offline Password Hash Auditing Engine & Companion Browser Demo',
+    summary:
+      'A defensive, strictly offline password hash security auditing toolkit. Supports MD5/SHA-1/SHA-256/SHA-512/bcrypt/Argon2id verification, four audit modes (dictionary, Hashcat-style rule mutation, bounded brute-force, and frequency-weighted Markov modeling), multiprocessing with resumable checkpointing, NIST SP 800-63B compliant reporting (HTML/JSON/CSV), and a localhost-only audit dashboard.',
+    challenge:
+      'Security teams and practitioners need to evaluate password policy resilience and identify weak hashes without exposing sensitive credential digests to external or online cracking services.',
+    solution:
+      'Built a strictly offline Python and FastAPI auditing engine with multiprocessing and resumable checkpointing across four audit strategies, generating NIST SP 800-63B compliant HTML/JSON/CSV reports alongside a companion React, TypeScript, and Vite browser demo.',
+    // Placeholder: reusing existing SOC monitor image until a dedicated HashGuard screenshot is added
+    image: projectSocMonitor,
+    imageAlt: 'HashGuard offline password security audit toolkit placeholder thumbnail',
+    featured: true,
+    metrics: [
+      { label: 'Hash Algorithms', value: '6 Supported' },
+      { label: 'Audit Modes', value: '4 Engines' },
+      { label: 'Compliance', value: 'NIST SP 800-63B' },
+    ],
+    techStack: [
+      'Python',
+      'FastAPI',
+      'Multiprocessing',
+      'Security',
+      'pytest',
+      'GitHub Actions (CI)',
+      'TypeScript',
+      'React',
+      'Vite',
+    ],
+    securityControls: [
+      {
+        framework: 'NIST SP 800-63B',
+        controlId: 'Offline Audit',
+        description:
+          'Strictly offline MD5/SHA-1/SHA-256/SHA-512/bcrypt/Argon2id verification, localhost-only dashboard, and compliant HTML/JSON/CSV reporting.',
+      },
+    ],
+    designHighlights: [
+      'Localhost-only audit dashboard with resumable multiprocessing checkpointing.',
+      'Companion browser demo built with React, TypeScript, and Vite.',
+    ],
+    liveUrl: 'https://hashguard-demo.vercel.app',
+    githubUrl: 'https://github.com/Itsjust-dan/Hashguard',
+  },
+  {
     id: 'transportation-app-interface',
     title: 'GoRide – Transportation App Interface',
     category: 'uiux',
