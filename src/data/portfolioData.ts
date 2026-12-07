@@ -5,10 +5,11 @@ import projectBankingRisk from '../assets/images/project_banking_risk_1792591176
 import projectFintechUi from '../assets/images/project_fintech_ui_1792591177231.jpg';
 import projectSocMonitor from '../assets/images/project_soc_monitor_1792591177328.jpg';
 import projectGoRideUi from '../assets/images/goride_minimal_ui_1793050252141.jpg';
+import projectHashGuard from '../assets/images/hashguard-screenshot.jpg';
 
 export const heroUserPhoto = '/assets/aistudio/Daan_18f7fc8c.jpeg';
 
-export { heroPortrait, projectBankingRisk, projectFintechUi, projectSocMonitor, projectGoRideUi };
+export { heroPortrait, projectBankingRisk, projectFintechUi, projectSocMonitor, projectGoRideUi, projectHashGuard };
 
 export const personalInfo = {
   name: 'Dan Adejinmi',
@@ -105,9 +106,8 @@ export const technicalProjects: Project[] = [
       'Security teams and practitioners need to evaluate password policy resilience and identify weak hashes without exposing sensitive credential digests to external or online cracking services.',
     solution:
       'Built a strictly offline Python and FastAPI auditing engine with multiprocessing and resumable checkpointing across four audit strategies, generating NIST SP 800-63B compliant HTML/JSON/CSV reports alongside a companion React, TypeScript, and Vite browser demo.',
-    // Placeholder: reusing existing SOC monitor image until a dedicated HashGuard screenshot is added
-    image: projectSocMonitor,
-    imageAlt: 'HashGuard offline password security audit toolkit placeholder thumbnail',
+    image: projectHashGuard,
+    imageAlt: 'HashGuard offline password security audit toolkit dashboard screenshot',
     featured: true,
     metrics: [
       { label: 'Hash Algorithms', value: '6 Supported' },
